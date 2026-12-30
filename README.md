@@ -9,9 +9,9 @@ This page has an excel file with a dataset of links for videos of grammatical er
 Here are the columns in the file
 - error:	 The error that the child produced (e.g., いくない)
 - correct: The best guess as to the target form (e.g.,	よくない)
-- errortype: A classification of the type of error (e.g.,	adjmorph)
+- errortype: A classification of the type of error (lexical, adjmorph, particle, perspective, verbmorph, transitivity, dependency)
 - details:  A description of the error	(e.g., いい+ kunai = よくない)
-- feedback: A letter code for the type of feedback	(e.g., N)
+- feedback: A letter code for the type of feedback	(N=No feedback, R=Recast, E=Repetition of Error, M=Query, CORR=Explicit Correction, L=Laugh)
 - feedbackDescription: A description of the feedback	(e.g., "なんで？)
 - gender:  The gender of the child who made the error (e.g,	female)
 - ageinmonths: Estimated age of the child in months (e.g.,	38 months)
