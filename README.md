@@ -2,9 +2,7 @@
 
 Franklin Chang, Saki Tsumura, and Tomoko Tatsumi
 
-Contact Franklin Chang with any questions about this dataset
-Contact me at {{< email "team@example.com" >}}
-
+Contact Franklin Chang with any questions about this dataset at {{< email "team@example.com" >}}
 
 This page has an excel file with a dataset of links for videos of grammatical errors by Japanese children.
 
