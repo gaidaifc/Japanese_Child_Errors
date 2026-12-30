@@ -1,0 +1,34 @@
+---
+title: "YouTube Video Selector"
+format: html
+---
+
+```{r}
+#| echo: false
+# Define your video list in R
+videos <- data.frame(
+  title = c("What is Quarto?", "Quarto Quick Start", "Create Documents with Quarto"),
+  id = c("_f3latmOhew", "_DlW1vBQIVM", "y5VcxMOnj3M")
+)
+
+# Pass the R dataframe to Observable JS
+ojs_define(video_data = videos)
+```
+
+```{ojs}
+//| echo: false
+// Transpose R dataframe for OJS
+videos_list = transpose(video_data)
+
+// Create dropdown selector
+viewof selected_video = Inputs.select(videos_list, {
+  label: "Choose a Video:",
+  format: x => x.title
+})
+
+// Render the YouTube iframe dynamically
+html`<iframe width="560" height="315" 
+  src="https://youtube.com{selected_video.id}" 
+  frameborder="0" allowfullscreen>
+</iframe>`
+```
