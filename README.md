@@ -31,5 +31,9 @@ Another child in the dataset made an error by saying “don’t come” using ki
 
 {% include youtube.html id="hShzExuw408" start="143" %}
 
+For example, a 44-month child was trying to say “I will cover myself with a blanket” where the accusative o particle is used to mark the moving theme object (the blanket) as in (5). But instead he marked the theme blanket with the ni particle (6, Miru mae ni tobe, 2023).
+
+{% include youtube.html id="1sQ6XSEfBEY" start="110" %}
+
 
 
