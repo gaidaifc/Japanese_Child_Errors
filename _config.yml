@@ -1,4 +1,7 @@
 title: A Video Dataset of Grammatical Errors in Japanese Children
+# Or, to remove the title/link completely in themes like Primer:
+name: true
+title: false
 github:
   is_project_page: false
 show_downloads: false
