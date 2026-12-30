@@ -6,4 +6,16 @@ Contact Franklin Chang with any questions about this dataset at [here](mailto:&#
 
 This page has an excel file with a dataset of links for videos of grammatical errors by Japanese children. 
 
+Here are the columns in the file
+- error	いくない！
+- correct	よくない！
+- errortype	adjmorph
+- details	いい+ kunai = よくない
+- feedback	N
+- feedbackDescription	"なんで？
+- (the father did not correct)"
+- gender	female
+- ageinmonths	38
+- URL	https://www.youtube.com/watch?v=JXRygyejSAw&t=97
+
 [Download the dataset](VideoDatasetChildErrorsDec30.xlsx)
