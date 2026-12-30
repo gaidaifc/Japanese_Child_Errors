@@ -1,12 +1,5 @@
 ## YouTube embed example
 
-The YouTube URL of the video is https://www.youtube.com/watch?v=JLMbpiywVxQ. 
-
-Here is how to embed the video:
-
-{% raw %}
-{% include youtube.html id="XDwXzoZ4pdw" %}  
-{% endraw %}
 
 {% include youtube.html id="XDwXzoZ4pdw" %}  
 
