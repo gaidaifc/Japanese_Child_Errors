@@ -27,4 +27,7 @@ Another example is a 3-year-old boy making an error by saying “it was good” 
 
 {% include youtube.html id="XDwXzoZ4pdw&t=11s" %}
 
+Another child in the dataset made an error by saying “don’t come” using ki-nai instead of the correct form ko-nai (Ayumi’s VLOG | Sweet 40s Blues, 2023). 
+
+{% include youtube.html id="hShzExuw408&t=143" %}
 
