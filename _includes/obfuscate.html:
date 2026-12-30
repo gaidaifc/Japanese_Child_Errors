@@ -1,0 +1,9 @@
+{% assign chars = include.text | split: "" %}
+{% for char in chars -%}
+  {%- case char -%}
+    {%- when "@" -%}&#64;
+    {%- when "." -%}&#46;
+    {%- when ":" -%}&#58;
+    {%- else -%}{{ char }}
+  {%- endcase -%}
+{%- endfor %}
