@@ -7,15 +7,14 @@ Contact Franklin Chang with any questions about this dataset at [here](mailto:&#
 This page has an excel file with a dataset of links for videos of grammatical errors by Japanese children. 
 
 Here are the columns in the file
-- error	いくない！
-- correct	よくない！
-- errortype	adjmorph
-- details	いい+ kunai = よくない
-- feedback	N
-- feedbackDescription	"なんで？
-- (the father did not correct)"
-- gender	female
-- ageinmonths	38
-- URL	https://www.youtube.com/watch?v=JXRygyejSAw&t=97
+- error:	 The error that the child produced (e.g., いくない)
+- correct: The best guess as to the target form (e.g.,	よくない)
+- errortype: A classification of the type of error (e.g.,	adjmorph)
+- details:  A description of the error	(e.g., いい+ kunai = よくない)
+- feedback: A letter code for the type of feedback	(e.g., N)
+- feedbackDescription: A description of the feedback	(e.g., "なんで？)
+- gender:  The gender of the child who made the error (e.g,	female)
+- ageinmonths: Estimated age of the child in months (e.g.,	38 months)
+- URL: The link for the video (e.g.,	https://www.youtube.com/watch?v=JXRygyejSAw&t=97)
 
 [Download the dataset](VideoDatasetChildErrorsDec30.xlsx)
