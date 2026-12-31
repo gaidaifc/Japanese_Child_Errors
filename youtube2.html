@@ -1,9 +1,10 @@
-<div class="video-container">
-  <iframe 
-    width="560" 
-    height="315" 
-    src="https://youtube.com/embed/{{ include.id }}?start=10" 
-    frameborder="0" 
+<div class="embed-container">
+  <iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/{{ include.id }}{% if include.start %}?start={{ include.start }}{% endif %}"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
     allowfullscreen>
   </iframe>
 </div>
