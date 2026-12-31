@@ -23,7 +23,9 @@ new stuff here
 
 <iframe 
     src="https://www.youtube.com/embed/hShzExuw408?start=143" 
-    allowfullscreen>
+    title="YouTube video player" frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    allowfullscreen
 </iframe>
 
 
