@@ -21,7 +21,7 @@ Here are the columns in the file
 
 One example in the Video dataset is a case of a 3-year-old girl creating an overgeneralization error by saying “not good” as i-kunai, where she has applied the negative adjective rule to irregular form (she should have said yo-kunai, Shisuku to nekomusu, 2022c). Starts around 1:36.
  
-{% include youtube2.html id="JXRygyejSAw" start="97" %}
+{% include youtube.html id="JXRygyejSAw" start="97" %}
 
 Another example is a 3-year-old boy making an error by saying “it was good” as ii-katta desu, which is an application of the past tense rule to the same irregular stem (the correct form is yo-katta desu, Yukiena family kosodate ryokou Vlog, 2026).
 
