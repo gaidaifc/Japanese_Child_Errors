@@ -33,7 +33,7 @@ Another example is a 3-year-old boy making an error by saying “it was good” 
 
 Another child in the dataset made an error by saying “don’t come” using ki-nai instead of the correct form ko-nai (Ayumi’s VLOG  Sweet 40s Blues, 2023). 
 
-{% include youtube.html id="hShzExuw408" start="143" %}
+[Watch on youtube](https://www.youtube.com/watch?v=hShzExuw408&t=143s)
 
 For example, a 44-month child was trying to say “I will cover myself with a blanket” where the accusative o particle is used to mark the moving theme object (the blanket) as in (5). But instead he marked the theme blanket with the ni particle (6, Miru mae ni tobe, 2023).
 
