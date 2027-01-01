@@ -23,15 +23,15 @@ Here are the columns in the file
 
 ## Below are the videos mentioned in the paper:
 
-One example in the Video dataset is a case of a 3-year-old girl creating an overgeneralization error by saying “not good” as i-kunai, where she has applied the negative adjective rule to irregular form (she should have said yo-kunai, Shisuku to nekomusu, 2022c). Starts around 1:36.
+One example in the Video dataset is a case of a 3-year-old girl creating an overgeneralization error by saying “not good” as *i-kunai*, where she has applied the negative adjective rule to irregular form (she should have said *yo-kunai*, Shisuku to nekomusu, 2022c). Starts around 1:36.
  
 {% include youtube.html id="JXRygyejSAw" start="97" %}
 
-Another example is a 3-year-old boy making an error by saying “it was good” as ii-katta desu, which is an application of the past tense rule to the same irregular stem (the correct form is yo-katta desu, Yukiena family kosodate ryokou Vlog, 2026).
+Another example is a 3-year-old boy making an error by saying “it was good” as *ii-katta desu*, which is an application of the past tense rule to the same irregular stem (the correct form is *yo-katta desu*, Yukiena family kosodate ryokou Vlog, 2026).
 
 {% include youtube.html id="XDwXzoZ4pdw" start="11" %}
 
-Another child in the dataset made an error by saying “don’t come” using ki-nai instead of the correct form ko-nai (Ayumi’s VLOG  Sweet 40s Blues, 2023). 
+Another child in the dataset made an error by saying “don’t come” using *ki-nai* instead of the correct form *ko-nai* (Ayumi’s VLOG  Sweet 40s Blues, 2023). 
 
 [Watch on youtube](https://www.youtube.com/watch?v=hShzExuw408&t=143s)
 
@@ -39,7 +39,7 @@ For example, a 44-month child was trying to say “I will cover myself with a bl
 
 {% include youtube.html id="1sQ6XSEfBEY" start="110" %}
 
-A similar error is made by a girl who put toothpaste on her floss, where she should have said (7), but she made the error in (8) (Hiro pii family tanoshiku ikuji, 2026).
+A similar error is made by a girl who put toothpaste on her floss, where she should have said *furosu	ni	hamigakiko	o	tsukete*, but she made the error and said *furosu	hamigakiko	ni	tsukete* (Hiro pii family tanoshiku ikuji, 2026).
 {% include youtube.html id="COAqlh9ze0I" start="234" %}
 
 For example, a 33-month-old child wanted his mom to give him more sauce and should have said “pour a little” (chotto kakete) using a transitive verb. But instead he used the incorrect intransitive form (chotto kakatte) (Miru mae ni tobe, 2022). 
