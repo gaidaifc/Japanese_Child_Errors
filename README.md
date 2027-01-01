@@ -19,6 +19,8 @@ Here are the columns in the file
 
 [Download the dataset](VideoDatasetChildErrorsDec30.xlsx)
 
+[Click here for information about the model](model.md)
+
 ## Below are the videos mentioned in the paper:
 
 One example in the Video dataset is a case of a 3-year-old girl creating an overgeneralization error by saying “not good” as i-kunai, where she has applied the negative adjective rule to irregular form (she should have said yo-kunai, Shisuku to nekomusu, 2022c). Starts around 1:36.
