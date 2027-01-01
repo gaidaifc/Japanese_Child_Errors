@@ -1,6 +1,7 @@
 ## Modeling Japanese Language Acquisition with a NanoGPT model
 
 This model is based on the nanoGPT model here.
+
 [nanogpt github]((https://github.com/karpathy/nanogpt)
 
 ### How a single attention head would work for next letter prediction for the phrase “it runs”:
