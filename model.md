@@ -4,7 +4,7 @@ This model is based on the code here.
 
 https://github.com/karpathy/nanogpt
 
-### Simplifed summary of how a single attention head would work for next letter prediction for the phrase “it runs”:
+### How a single attention head would work for next letter prediction for the phrase “it runs”:
 
 - Model is trying to predict “s” after ”run” based on the fact that “it” is singular.
 
@@ -28,4 +28,10 @@ https://github.com/karpathy/nanogpt
    
     d. Attention Dropout: Drop some weights to avoid overfitting
    
-4. Multiply attentional weight matrix with Value to create output result (probabilities for each letter) 
+4. Multiply attentional weight matrix with Value to create output result (probabilities for each letter)
+
+### Multiple attentional heads
+
+- The model has multiple attentional heads that run in parallel with the same inputs and architecture.
+- Each head starts with a different set of random weights, so each head tends to focus on different aspects (e.g., sequencing of letters in words, long distance agreement) 
+
